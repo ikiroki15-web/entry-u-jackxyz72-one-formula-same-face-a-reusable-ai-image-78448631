@@ -9,7 +9,8 @@ CHECK(any NO=reject):mole left? eye gap/brows/jaw/hairline same? key left,rim ri
 
 
 def main() -> None:
-    assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
+    """Write the formula; the gate accepts 1..1000 non-blank characters."""
+    assert ENTRY.strip() and 1 <= len(ENTRY) <= 1000, len(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
